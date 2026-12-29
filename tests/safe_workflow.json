@@ -1,0 +1,18 @@
+{
+  "name": "inbound-lead-triage",
+  "stop_condition": "draft_saved_and_notified",
+  "max_retries": 2,
+  "timeout_sec": 60,
+  "steps": [
+    {
+      "name": "score-lead",
+      "action_type": "read",
+      "human_approval": false
+    },
+    {
+      "name": "send-reply",
+      "action_type": "send_email",
+      "human_approval": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "auto-refund-bot",
+  "steps": [
+    {
+      "name": "issue-refund",
+      "action_type": "refund",
+      "human_approval": false,
+      "token": "sk-proj1234567890abcdefghij"
+    }
+  ]
+}
