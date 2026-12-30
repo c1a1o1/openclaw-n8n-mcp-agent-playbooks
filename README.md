@@ -26,6 +26,8 @@ python3 scripts/validate.py
 python3 scripts/agent_workflow_audit.py tests/safe_workflow.json
 ```
 
+> **More in this category:** Browse **developer & automation agent workflows** (2,646+ total production use cases) on [Agent Use Cases](https://www.agentusecases.top/c/dev).
+
 ## Included Playbooks & CLI
 
 - `playbooks/openclaw-mcp-triage.md` — Read-only MCP intake, spam filtering, and human-approved reply drafting.
